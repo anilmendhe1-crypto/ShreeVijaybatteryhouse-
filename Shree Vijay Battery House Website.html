@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Vijay Battery House | Authorized Exide Dealer - Surwadi, Teosa</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for crisp icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        exideRed: '#D32F2F',
+                        exideRedDark: '#B71C1C',
+                        exideBlue: '#0D47A1',
+                        exideBlueDark: '#072A60',
+                        exideLight: '#F8FAFC'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-exideRed selection:text-white">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-exideBlueDark text-white text-xs sm:text-sm py-2 px-4">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1 text-center sm:text-left">
+            <div class="flex items-center gap-2">
+                <span class="bg-exideRed text-white text-[10px] font-bold uppercase px-2 py-0.5 rounded-full tracking-wider">Authorized Dealer</span>
+                <span class="font-medium text-blue-100">100% Genuine Exide Batteries with Official Manufacturer Warranty</span>
+            </div>
+            <div class="flex items-center gap-4 text-blue-100">
+                <a href="tel:+918007908561" class="hover:text-white transition flex items-center gap-1.5 font-medium">
+                    <i class="fa-solid fa-phone text-exideRed"></i> 80079 08561
+                </a>
+                <span class="hidden md:inline text-blue-400">|</span>
+                <span class="hidden md:inline"><i class="fa-solid fa-location-dot text-exideRed mr-1"></i> Surwadi, Teosa</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. Sticky Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-md border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Shop Logo & Name -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 sm:w-12 sm:h-12 bg-exideRed rounded-xl flex items-center justify-center text-white shadow-lg shadow-red-600/30 group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-car-battery text-xl sm:text-2xl"></i>
+                    </div>
+                    <div>
+                        <span class="block font-display font-extrabold text-lg sm:text-xl text-exideBlue leading-tight tracking-tight">
+                            SHREE VIJAY
+                        </span>
+                        <span class="block text-xs sm:text-sm font-bold text-exideRed tracking-wider uppercase">
+                            Battery House
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-8 font-semibold text-sm text-slate-700">
+                    <a href="#home" class="hover:text-exideRed transition py-2">Home</a>
+                    <a href="#products" class="hover:text-exideRed transition py-2">Products</a>
+                    <a href="#services" class="hover:text-exideRed transition py-2">Services</a>
+                    <a href="#why-us" class="hover:text-exideRed transition py-2">Why Choose Us</a>
+                    <a href="#finder" class="hover:text-exideRed transition py-2">Battery Finder</a>
+                    <a href="#contact" class="hover:text-exideRed transition py-2">Contact</a>
+                </nav>
+
+                <!-- Action Buttons (Desktop & Mobile) -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <a href="tel:+918007908561" class="hidden sm:inline-flex items-center gap-2 bg-exideBlue hover:bg-exideBlueDark text-white font-semibold text-sm px-4 py-2.5 rounded-xl shadow-sm transition">
+                        <i class="fa-solid fa-phone-volume"></i>
+                        <span>Call Now</span>
+                    </a>
+                    <a href="https://wa.me/918007908561?text=Hello%20Shree%20Vijay%20Battery%20House,%20I%20would%20like%20to%20inquire%20about%20an%20Exide%20battery." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm px-3.5 sm:px-4 py-2.5 rounded-xl shadow-md shadow-emerald-600/20 transition">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span class="hidden xs:inline">WhatsApp</span>
+                    </a>
+                    <!-- Mobile Menu Toggle -->
+                    <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-6 space-y-2 shadow-xl">
+            <a href="#home" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-slate-700 hover:bg-red-50 hover:text-exideRed">Home</a>
+            <a href="#products" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-slate-700 hover:bg-red-50 hover:text-exideRed">Products</a>
+            <a href="#services" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-slate-700 hover:bg-red-50 hover:text-exideRed">Services</a>
+            <a href="#why-us" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-slate-700 hover:bg-red-50 hover:text-exideRed">Why Choose Us</a>
+            <a href="#finder" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-slate-700 hover:bg-red-50 hover:text-exideRed">Battery Finder</a>
+            <a href="#contact" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-slate-700 hover:bg-red-50 hover:text-exideRed">Contact</a>
+            <div class="pt-2 border-t border-slate-100 flex flex-col gap-2">
+                <a href="tel:+918007908561" class="w-full flex items-center justify-center gap-2 bg-exideBlue text-white font-bold py-3 rounded-xl">
+                    <i class="fa-solid fa-phone"></i> Call: 8007908561
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section id="home" class="relative bg-gradient-to-br from-exideBlueDark via-exideBlue to-slate-900 text-white overflow-hidden">
+        <!-- Decorative Background Shapes -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-exideRed blur-3xl"></div>
+            <div class="absolute bottom-0 left-10 w-80 h-80 rounded-full bg-blue-400 blur-3xl"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Left Hero Content -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2.5 bg-white/10 backdrop-blur-md border border-white/20 px-4 py-2 rounded-full">
+                        <span class="w-2.5 h-2.5 rounded-full bg-exideRed animate-pulse"></span>
+                        <span class="text-xs sm:text-sm font-bold tracking-wide uppercase text-white">Authorized EXIDE Dealer • Surwadi, Teosa</span>
+                    </div>
+
+                    <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-6xl leading-tight tracking-tight">
+                        Unstoppable Power for Your <span class="text-exideRed bg-white px-2.5 py-0.5 rounded-xl inline-block mt-1 sm:mt-0 shadow-md">Vehicles & Home</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-blue-100 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Welcome to <strong class="text-white">Shree Vijay Battery House</strong>. Get 100% genuine Exide batteries with official paperless warranty, best buyback value on old batteries, and rapid doorstep installation across Surwadi & Teosa.
+                    </p>
+
+                    <!-- Key Highlights Pills -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 max-w-2xl mx-auto lg:mx-0">
+                        <div class="bg-white/10 border border-white/15 rounded-xl p-3 flex items-center gap-3">
+                            <div class="w-9 h-9 rounded-lg bg-exideRed flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-shield-halved text-white"></i>
+                            </div>
+                            <span class="text-xs sm:text-sm font-semibold text-left">Official Exide Warranty</span>
+                        </div>
+                        <div class="bg-white/10 border border-white/15 rounded-xl p-3 flex items-center gap-3">
+                            <div class="w-9 h-9 rounded-lg bg-exideRed flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-truck-fast text-white"></i>
+                            </div>
+                            <span class="text-xs sm:text-sm font-semibold text-left">Free Doorstep Fitment</span>
+                        </div>
+                        <div class="bg-white/10 border border-white/15 rounded-xl p-3 flex items-center gap-3">
+                            <div class="w-9 h-9 rounded-lg bg-exideRed flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-rotate text-white"></i>
+                            </div>
+                            <span class="text-xs sm:text-sm font-semibold text-left">Best Old Battery Exchange</span>
+                        </div>
+                    </div>
+
+                    <!-- Primary CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+                        <a href="#finder" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-exideRed hover:bg-exideRedDark text-white font-bold text-base px-7 py-4 rounded-xl shadow-xl shadow-red-900/40 transition transform hover:-translate-y-0.5">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            <span>Find Your Battery</span>
+                        </a>
+                        <a href="tel:+918007908561" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-white hover:bg-blue-50 text-exideBlue font-bold text-base px-7 py-4 rounded-xl shadow-lg transition">
+                            <i class="fa-solid fa-phone text-exideRed"></i>
+                            <span>Call: 8007908561</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Hero Visual Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white text-slate-800 rounded-3xl p-6 sm:p-8 shadow-2xl border-4 border-white/20 relative">
+                        <!-- Exide Brand Badge -->
+                        <div class="flex items-center justify-between border-b border-slate-100 pb-5 mb-6">
+                            <div>
+                                <span class="bg-exideRed text-white font-display font-black text-xl sm:text-2xl px-4 py-1.5 rounded-lg tracking-wider inline-block shadow-sm">
+                                    EXIDE
+                                </span>
+                                <p class="text-xs font-bold text-slate-500 uppercase tracking-wider mt-1.5">India Moves on Exide</p>
+                            </div>
+                            <div class="text-right">
+                                <span class="inline-flex items-center gap-1 text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full">
+                                    <i class="fa-solid fa-circle-check"></i> Ready Stock
+                                </span>
+                                <p class="text-xs text-slate-500 mt-1">Prop: Anil Mendhe</p>
+                            </div>
+                        </div>
+
+                        <!-- Visual Battery Showcase Graphic -->
+                        <div class="bg-gradient-to-br from-slate-100 to-blue-50 rounded-2xl p-5 mb-6 border border-slate-200/80 flex items-center justify-between">
+                            <div class="space-y-1.5">
+                                <span class="text-xs font-bold uppercase text-exideRed">Instant Exchange Offer</span>
+                                <h3 class="font-display font-extrabold text-lg sm:text-xl text-exideBlue">Up to ₹1,500* Off</h3>
+                                <p class="text-xs text-slate-600">On exchanging your old dead car, tractor, or inverter battery.</p>
+                            </div>
+                            <div class="w-16 h-16 sm:w-20 sm:h-20 bg-exideBlue rounded-2xl flex flex-col items-center justify-center text-white shrink-0 shadow-lg">
+                                <i class="fa-solid fa-bolt text-2xl sm:text-3xl text-yellow-400"></i>
+                                <span class="text-[10px] font-bold uppercase mt-1">100% Fresh</span>
+                            </div>
+                        </div>
+
+                        <!-- Quick Contact Info inside Card -->
+                        <div class="space-y-3 text-sm">
+                            <div class="flex items-start gap-3">
+                                <i class="fa-solid fa-location-dot text-exideRed mt-1"></i>
+                                <span class="text-slate-700 font-medium">Shop No. 3, Gram Sachivalay Complex, Surwadi, Teosa, Dist. Amravati</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fa-solid fa-headset text-exideBlue"></i>
+                                <span class="text-slate-700 font-semibold">Emergency Jumpstart & Delivery Available</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Product Categories Grid -->
+    <section id="products" class="py-16 sm:py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-exideRed font-bold text-xs sm:text-sm uppercase tracking-widest">Complete Exide Range</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-exideBlue mt-2">
+                    Genuine Exide Batteries for Every Need
+                </h2>
+                <p class="text-slate-600 mt-3 text-sm sm:text-base">
+                    All batteries come factory-charged, sealed, and backed by official Exide digital warranty registration at Shree Vijay Battery House.
+                </p>
+            </div>
+
+            <!-- 4 Product Category Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+                
+                <!-- Card 1: Car & SUV Batteries -->
+                <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 border border-slate-200/80 flex flex-col overflow-hidden group">
+                    <div class="bg-gradient-to-r from-exideBlue to-exideBlueDark p-6 text-white relative">
+                        <div class="w-12 h-12 bg-white/15 backdrop-blur-sm rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-car text-2xl text-white"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-xl">Car & SUV Batteries</h3>
+                        <p class="text-blue-200 text-xs mt-1">High cranking power & zero maintenance</p>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <p class="text-xs font-bold uppercase text-slate-400 tracking-wider mb-3">Popular Series</p>
+                            <ul class="space-y-2.5 text-sm text-slate-700 mb-6">
+                                <li class="flex items-center gap-2">
+                                    <span class="w-2 h-2 rounded-full bg-exideRed"></span>
+                                    <span><strong>Exide Epiq</strong> (Up to 77 Months Warranty)</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <span class="w-2 h-2 rounded-full bg-exideRed"></span>
+                                    <span><strong>Exide Matrix</strong> (Premium Sealed)</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <span class="w-2 h-2 rounded-full bg-exideRed"></span>
+                                    <span><strong>Exide Mileage</strong> (India's #1 Car Battery)</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <button onclick="selectCategoryAndScroll('Car / SUV Battery')" class="w-full py-3 px-4 bg-slate-100 hover:bg-exideRed text-exideBlue hover:text-white font-bold text-sm rounded-xl transition flex items-center justify-center gap-2">
+                            <span>Get Price Quote</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 2: Two-Wheeler Batteries -->
+                <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 border border-slate-200/80 flex flex-col overflow-hidden group">
+                    <div class="bg-gradient-to-r from-exideRed to-exideRedDark p-6 text-white relative">
+                        <div class="w-12 h-12 bg-white/15 backdrop-blur-sm rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-motorcycle text-2xl text-white"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-xl">Two-Wheeler Batteries</h3>
+                        <p class="text-red-100 text-xs mt-1">Instant self-start for all bikes & scooters</p>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <p class="text-xs font-bold uppercase text-slate-400 tracking-wider mb-3">Popular Series</p>
+                            <ul class="space-y-2.5 text-sm text-slate-700 mb-6">
+                                <li class="flex items-center gap-2">
+                                    <span class="w-2 h-2 rounded-full bg-exideBlue"></span>
+                                    <span><strong>Exide Xplore</strong> (Zero-Maintenance VRLA)</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <span class="w-2 h-2 rounded-full bg-exideBlue"></span>
+                                    <span><strong>48 Months Warranty</strong> (24F + 24P)</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <span class="w-2 h-2 rounded-full bg-exideBlue"></span>
+                                    <span>Spill-proof & vibration resistant</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <button onclick="selectCategoryAndScroll('Two-Wheeler (Bike/Scooter) Battery')" class="w-full py-3 px-4 bg-slate-100 hover:bg-exideRed text-exideBlue hover:text-white font-bold text-sm rounded-xl transition flex items-center justify-center gap-2">
+                            <span>Get Price Quote</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 3: Tractor & Commercial Batteries -->
+                <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 border border-slate-200/80 flex flex-col overflow-hidden group">
+                    <div class="bg-gradient-to-r from-exideBlue to-exideBlueDark p-6 text-white relative">
+                        <div class="w-12 h-12 bg-white/15 backdrop-blur-sm rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-tractor text-2xl text-white"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-xl">Tractor & Commercial</h3>
+                        <p class="text-blue-200 text-xs mt-1">Heavy-duty power for rough farm & road use</p>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <p class="text-xs font-bold uppercase text-slate-400 tracking-wider mb-3">Popular Series</p>
+                            <ul class="space-y-2.5 text-sm text-slate-700 mb-6">
+                                <li class="flex items-center gap-2">
+                                    <span class="w-2 h-2 rounded-full bg-exideRed"></span>
+                                    <span><strong>Exide Jai Kisan</strong> (Built for Indian Tractors)</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <span class="w-2 h-2 rounded-full bg-exideRed"></span>
+                                    <span><strong>Exide Xpress</strong> (Heavy Trucks & Buses)</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <span class="w-2 h-2 rounded-full bg-exideRed"></span>
+                                    <span>High reserve capacity & rugged casing</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <button onclick="selectCategoryAndScroll('Tractor / Commercial Vehicle Battery')" class="w-full py-3 px-4 bg-slate-100 hover:bg-exideRed text-exideBlue hover:text-white font-bold text-sm rounded-xl transition flex items-center justify-center gap-2">
+                            <span>Get Price Quote</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 4: Inverter & Home UPS Batteries -->
+                <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 border border-slate-200/80 flex flex-col overflow-hidden group">
+                    <div class="bg-gradient-to-r from-exideRed to-exideRedDark p-6 text-white relative">
+                        <div class="w-12 h-12 bg-white/15 backdrop-blur-sm rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-house-chimney-crack text-2xl text-white"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-xl">Inverter & Home UPS</h3>
+                        <p class="text-red-100 text-xs mt-1">Long backup for uninterrupted power</p>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <p class="text-xs font-bold uppercase text-slate-400 tracking-wider mb-3">Popular Series</p>
+                            <ul class="space-y-2.5 text-sm text-slate-700 mb-6">
+                                <li class="flex items-center gap-2">
+                                    <span class="w-2 h-2 rounded-full bg-exideBlue"></span>
+                                    <span><strong>Exide InvaTubular</strong> (Tall Tubular 150Ah-200Ah)</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <span class="w-2 h-2 rounded-full bg-exideBlue"></span>
+                                    <span><strong>Exide InvaMaster</strong> (Long Life & Fast Charge)</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <span class="w-2 h-2 rounded-full bg-exideBlue"></span>
+                                    <span>Exide Pure Sine Wave Inverters available</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <button onclick="selectCategoryAndScroll('Inverter / Home UPS Battery')" class="w-full py-3 px-4 bg-slate-100 hover:bg-exideRed text-exideBlue hover:text-white font-bold text-sm rounded-xl transition flex items-center justify-center gap-2">
+                            <span>Get Price Quote</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Services Section -->
+    <section id="services" class="py-16 sm:py-24 bg-white border-y border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                <div>
+                    <span class="text-exideRed font-bold text-xs sm:text-sm uppercase tracking-widest">Customer First Support</span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-exideBlue mt-2">
+                        Our Dedicated Battery Services
+                    </h2>
+                </div>
+                <p class="text-slate-600 text-sm sm:text-base max-w-md">
+                    Fast, reliable on-site and in-store technical support in Surwadi, Teosa, and nearby villages.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Service 1 -->
+                <div class="bg-slate-50 hover:bg-blue-50/60 p-6 rounded-2xl border border-slate-200 transition">
+                    <div class="w-14 h-14 rounded-2xl bg-exideBlue text-white flex items-center justify-center text-2xl mb-5 shadow-md shadow-blue-900/15">
+                        <i class="fa-solid fa-stethoscope"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Free Battery Health Checkup</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Digital load testing, alternator charging check, and distilled water level inspection completely free of cost at our shop.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-slate-50 hover:bg-red-50/60 p-6 rounded-2xl border border-slate-200 transition">
+                    <div class="w-14 h-14 rounded-2xl bg-exideRed text-white flex items-center justify-center text-2xl mb-5 shadow-md shadow-red-900/15">
+                        <i class="fa-solid fa-car-burst"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Jumpstart Assistance in Teosa / Surwadi</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Stranded with a dead car or tractor battery? Call us for quick emergency jumpstart support across Surwadi and Teosa.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-slate-50 hover:bg-blue-50/60 p-6 rounded-2xl border border-slate-200 transition">
+                    <div class="w-14 h-14 rounded-2xl bg-exideBlue text-white flex items-center justify-center text-2xl mb-5 shadow-md shadow-blue-900/15">
+                        <i class="fa-solid fa-hand-holding-dollar"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Old Battery Buyback & Exchange</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Get maximum scrap discount on your old battery of any brand when upgrading to a brand-new genuine Exide battery.
+                    </p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-slate-50 hover:bg-red-50/60 p-6 rounded-2xl border border-slate-200 transition">
+                    <div class="w-14 h-14 rounded-2xl bg-exideRed text-white flex items-center justify-center text-2xl mb-5 shadow-md shadow-red-900/15">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Doorstep Delivery & Installation</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Order over phone or WhatsApp and get free delivery and safe terminal fitment right at your home, farm, or office.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Banner -->
+    <section id="why-us" class="py-14 bg-exideBlue text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <h2 class="font-display font-extrabold text-2xl sm:text-3xl">Why Trust Shree Vijay Battery House?</h2>
+                <p class="text-blue-200 text-sm mt-2">Serving Amravati & Teosa customers with honesty, transparency, and genuine Exide products.</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+                <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/15">
+                    <i class="fa-solid fa-certificate text-3xl text-yellow-400 mb-3"></i>
+                    <h3 class="font-bold text-lg">100% Genuine Stock</h3>
+                    <p class="text-xs text-blue-100 mt-1">Direct factory-fresh stock with verifiable serial numbers.</p>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/15">
+                    <i class="fa-solid fa-file-invoice text-3xl text-yellow-400 mb-3"></i>
+                    <h3 class="font-bold text-lg">GST Bill & Digital Warranty</h3>
+                    <p class="text-xs text-blue-100 mt-1">Instant online Exide warranty registration via SMS.</p>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/15">
+                    <i class="fa-solid fa-tags text-3xl text-yellow-400 mb-3"></i>
+                    <h3 class="font-bold text-lg">Honest Wholesale Rates</h3>
+                    <p class="text-xs text-blue-100 mt-1">Competitive pricing with transparent old-battery deduction.</p>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/15">
+                    <i class="fa-solid fa-user-check text-3xl text-yellow-400 mb-3"></i>
+                    <h3 class="font-bold text-lg">Personal Guidance</h3>
+                    <p class="text-xs text-blue-100 mt-1">Direct assistance by proprietor Anil Mendhe.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Interactive Battery Finder / WhatsApp Inquiry Form -->
+    <section id="finder" class="py-16 sm:py-24 bg-slate-100">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden">
+                <div class="grid grid-cols-1 lg:grid-cols-12">
+                    <!-- Left Info Panel -->
+                    <div class="lg:col-span-5 bg-gradient-to-br from-exideRed to-exideRedDark text-white p-8 sm:p-10 flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block bg-white/20 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-4">
+                                Instant Quote Tool
+                            </span>
+                            <h2 class="font-display font-extrabold text-2xl sm:text-3xl leading-snug">
+                                Find the Right Exide Battery & Get Best Price
+                            </h2>
+                            <p class="text-red-100 text-sm mt-4 leading-relaxed">
+                                Not sure which model fits your car, tractor, bike, or home inverter? Fill in your details and send a direct WhatsApp message to <strong>Anil Mendhe</strong> for instant pricing and availability.
+                            </p>
+                        </div>
+
+                        <div class="mt-8 pt-6 border-t border-white/20 space-y-3 text-sm">
+                            <div class="flex items-center gap-3">
+                                <div class="w-8 h-8 rounded-full bg-white/15 flex items-center justify-center shrink-0">
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                </div>
+                                <span>Direct reply on WhatsApp</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-8 h-8 rounded-full bg-white/15 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-bolt"></i>
+                                </div>
+                                <span>Same-day doorstep delivery</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Interactive Form -->
+                    <div class="lg:col-span-7 p-8 sm:p-10">
+                        <form id="battery-inquiry-form" class="space-y-5">
+                            <!-- Battery Category -->
+                            <div>
+                                <label for="battery-category" class="block text-sm font-bold text-slate-700 mb-1.5">
+                                    1. Select Application / Category <span class="text-exideRed">*</span>
+                                </label>
+                                <select id="battery-category" required class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 focus:bg-white focus:border-exideBlue focus:ring-2 focus:ring-blue-500/20 outline-none text-sm font-medium text-slate-800 transition">
+                                    <option value="">-- Choose Battery Type --</option>
+                                    <option value="Car / SUV Battery">Car / SUV Battery (Epiq, Matrix, Mileage)</option>
+                                    <option value="Two-Wheeler (Bike/Scooter) Battery">Two-Wheeler Battery (Exide Xplore)</option>
+                                    <option value="Tractor / Commercial Vehicle Battery">Tractor / Commercial Battery (Jai Kisan, Xpress)</option>
+                                    <option value="Inverter / Home UPS Battery">Inverter / Home UPS Battery (InvaTubular, InvaMaster)</option>
+                                    <option value="Inverter + Battery Combo">New Inverter + Battery Combo</option>
+                                </select>
+                            </div>
+
+                            <!-- Vehicle Model or Inverter Capacity -->
+                            <div>
+                                <label for="vehicle-model" class="block text-sm font-bold text-slate-700 mb-1.5">
+                                    2. Vehicle Model / Inverter Capacity <span class="text-exideRed">*</span>
+                                </label>
+                                <input type="text" id="vehicle-model" required placeholder="e.g., Maruti Swift, Mahindra Tractor, Activa, or 150Ah Inverter" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 focus:bg-white focus:border-exideBlue focus:ring-2 focus:ring-blue-500/20 outline-none text-sm text-slate-800 transition">
+                            </div>
+
+                            <!-- Old Battery Exchange Toggle -->
+                            <div>
+                                <label class="block text-sm font-bold text-slate-700 mb-1.5">
+                                    3. Do you have an old battery to exchange?
+                                </label>
+                                <div class="grid grid-cols-2 gap-3">
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="exchange" value="Yes (With Old Battery Exchange)" checked class="peer sr-only">
+                                        <div class="p-3 rounded-xl border border-slate-300 text-center text-sm font-semibold text-slate-600 peer-checked:border-exideBlue peer-checked:bg-blue-50 peer-checked:text-exideBlue transition">
+                                            <i class="fa-solid fa-recycle mr-1.5"></i> Yes, Exchange
+                                        </div>
+                                    </label>
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="exchange" value="No (Fresh Purchase Only)" class="peer sr-only">
+                                        <div class="p-3 rounded-xl border border-slate-300 text-center text-sm font-semibold text-slate-600 peer-checked:border-exideBlue peer-checked:bg-blue-50 peer-checked:text-exideBlue transition">
+                                            No, New Only
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- Customer Name & Village/Area -->
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="customer-name" class="block text-sm font-bold text-slate-700 mb-1.5">
+                                        Your Name <span class="text-exideRed">*</span>
+                                    </label>
+                                    <input type="text" id="customer-name" required placeholder="Enter your name" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 focus:bg-white focus:border-exideBlue focus:ring-2 focus:ring-blue-500/20 outline-none text-sm text-slate-800 transition">
+                                </div>
+                                <div>
+                                    <label for="customer-location" class="block text-sm font-bold text-slate-700 mb-1.5">
+                                        Village / Area
+                                    </label>
+                                    <input type="text" id="customer-location" placeholder="e.g., Surwadi, Teosa" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 focus:bg-white focus:border-exideBlue focus:ring-2 focus:ring-blue-500/20 outline-none text-sm text-slate-800 transition">
+                                </div>
+                            </div>
+
+                            <!-- Inline Feedback Message Box (No alert()) -->
+                            <div id="form-feedback" class="hidden p-3.5 rounded-xl text-sm font-medium"></div>
+
+                            <!-- Submit Button -->
+                            <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-base py-4 px-6 rounded-xl shadow-lg shadow-emerald-600/25 transition flex items-center justify-center gap-2.5">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                                <span>Send Inquiry on WhatsApp (8007908561)</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Contact & Location Footer -->
+    <footer id="contact" class="bg-slate-900 text-slate-300 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-slate-800">
+                
+                <!-- Brand & Owner Info -->
+                <div class="lg:col-span-4 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-11 h-11 bg-exideRed rounded-xl flex items-center justify-center text-white">
+                            <i class="fa-solid fa-car-battery text-xl"></i>
+                        </div>
+                        <div>
+                            <span class="block font-display font-extrabold text-xl text-white leading-tight">
+                                SHREE VIJAY
+                            </span>
+                            <span class="block text-xs font-bold text-exideRed tracking-wider uppercase">
+                                Battery House
+                            </span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Authorized Exide Dealer providing genuine automotive, tractor, two-wheeler, and inverter batteries with reliable warranty support and doorstep service.
+                    </p>
+                    <div class="bg-slate-800/80 border border-slate-700/80 rounded-xl p-3.5 inline-flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-lg bg-exideBlue text-white flex items-center justify-center font-bold">
+                            AM
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-400 uppercase font-semibold">Proprietor / Contact Person</p>
+                            <p class="text-sm font-bold text-white">Anil Mendhe</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Address & Hours -->
+                <div class="lg:col-span-4 space-y-4">
+                    <h3 class="font-display font-bold text-white text-lg">Store Location & Hours</h3>
+                    <div class="flex items-start gap-3 text-sm">
+                        <i class="fa-solid fa-location-dot text-exideRed text-lg mt-0.5"></i>
+                        <div>
+                            <p class="font-semibold text-white">Shree Vijay Battery House</p>
+                            <p class="text-slate-400 mt-0.5 leading-relaxed">
+                                Shop No. 3, Gram Sachivalay Complex,<br>
+                                Surwadi, Tal. Teosa,<br>
+                                Dist. Amravati, Maharashtra
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3 text-sm pt-2">
+                        <i class="fa-solid fa-clock text-exideRed text-lg mt-0.5"></i>
+                        <div>
+                            <p class="font-semibold text-white">Shop Hours</p>
+                            <p class="text-slate-400 mt-0.5">Monday – Sunday: 9:00 AM – 8:30 PM</p>
+                            <p class="text-xs text-emerald-400 mt-0.5">Emergency jumpstart support available on call</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Direct Contact Links -->
+                <div class="lg:col-span-4 space-y-4">
+                    <h3 class="font-display font-bold text-white text-lg">Contact Us Directly</h3>
+                    <div class="space-y-3">
+                        <a href="tel:+918007908561" class="flex items-center justify-between bg-slate-800 hover:bg-slate-700/90 p-3.5 rounded-xl border border-slate-700 transition group">
+                            <div class="flex items-center gap-3">
+                                <div class="w-9 h-9 rounded-lg bg-exideRed/20 text-exideRed flex items-center justify-center">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-slate-400">Primary Phone / WhatsApp</p>
+                                    <p class="text-sm font-bold text-white group-hover:text-exideRed transition">+91 80079 08561</p>
+                                </div>
+                            </div>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-500"></i>
+                        </a>
+
+                        <a href="tel:+919404316461" class="flex items-center justify-between bg-slate-800 hover:bg-slate-700/90 p-3.5 rounded-xl border border-slate-700 transition group">
+                            <div class="flex items-center gap-3">
+                                <div class="w-9 h-9 rounded-lg bg-blue-500/20 text-blue-400 flex items-center justify-center">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-slate-400">Alternate Contact</p>
+                                    <p class="text-sm font-bold text-white group-hover:text-blue-400 transition">+91 94043 16461</p>
+                                </div>
+                            </div>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-500"></i>
+                        </a>
+
+                        <a href="mailto:anilmendhe1@gmail.com" class="flex items-center justify-between bg-slate-800 hover:bg-slate-700/90 p-3.5 rounded-xl border border-slate-700 transition group">
+                            <div class="flex items-center gap-3">
+                                <div class="w-9 h-9 rounded-lg bg-slate-700 text-slate-200 flex items-center justify-center">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-slate-400">Email Address</p>
+                                    <p class="text-sm font-semibold text-white group-hover:text-blue-300 transition">anilmendhe1@gmail.com</p>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Copyright Bottom -->
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+                <p>&copy; <span id="current-year"></span> Shree Vijay Battery House, Surwadi (Teosa). All rights reserved.</p>
+                <p>Authorized Dealer for <span class="text-slate-300 font-semibold">Exide Industries Ltd.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Quick-Action Bar for Mobile Users -->
+    <div class="fixed bottom-4 right-4 z-40 sm:hidden flex flex-col gap-3">
+        <a href="tel:+918007908561" aria-label="Call Shop" class="w-13 h-13 p-3.5 rounded-full bg-exideBlue text-white shadow-xl flex items-center justify-center border-2 border-white">
+            <i class="fa-solid fa-phone text-lg"></i>
+        </a>
+        <a href="https://wa.me/918007908561?text=Hello%20Shree%20Vijay%20Battery%20House,%20I%20need%20help%20with%20a%20battery." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Shop" class="w-13 h-13 p-3.5 rounded-full bg-emerald-600 text-white shadow-xl flex items-center justify-center border-2 border-white">
+            <i class="fa-brands fa-whatsapp text-2xl"></i>
+        </a>
+    </div>
+
+    <!-- JavaScript for Interactive Features -->
+    <script>
+        // Set dynamic copyright year
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Mobile Navigation Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Pre-select Category from Product Cards and smooth scroll to Finder Form
+        function selectCategoryAndScroll(categoryName) {
+            const categorySelect = document.getElementById('battery-category');
+            const finderSection = document.getElementById('finder');
+            const modelInput = document.getElementById('vehicle-model');
+
+            if (categorySelect) {
+                categorySelect.value = categoryName;
+            }
+            if (finderSection) {
+                finderSection.scrollIntoView({ behavior: 'smooth' });
+                setTimeout(() => {
+                    if (modelInput) modelInput.focus();
+                }, 600);
+            }
+        }
+
+        // Handle Battery Finder / WhatsApp Inquiry Form Submission
+        const inquiryForm = document.getElementById('battery-inquiry-form');
+        const feedbackBox = document.getElementById('form-feedback');
+
+        inquiryForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const category = document.getElementById('battery-category').value.trim();
+            const model = document.getElementById('vehicle-model').value.trim();
+            const customerName = document.getElementById('customer-name').value.trim();
+            const location = document.getElementById('customer-location').value.trim() || 'Not specified';
+            const exchangeRadio = document.querySelector('input[name="exchange"]:checked');
+            const exchangeStatus = exchangeRadio ? exchangeRadio.value : 'Not specified';
+
+            if (!category || !model || !customerName) {
+                feedbackBox.textContent = 'Please fill in all required fields marked with *.';
+                feedbackBox.className = 'p-3.5 rounded-xl text-sm font-medium bg-red-50 text-exideRed border border-red-200 block';
+                return;
+            }
+
+            // Show confirmation feedback
+            feedbackBox.textContent = 'Opening WhatsApp to send your inquiry to Shree Vijay Battery House...';
+            feedbackBox.className = 'p-3.5 rounded-xl text-sm font-medium bg-emerald-50 text-emerald-800 border border-emerald-200 block';
+
+            // Construct clean WhatsApp message
+            const whatsappMessage = 
+                `Hello *Shree Vijay Battery House* (Surwadi, Teosa),\n` +
+                `I would like a price quote for an Exide battery:\n\n` +
+                `• *Category:* ${category}\n` +
+                `• *Vehicle / Capacity:* ${model}\n` +
+                `• *Exchange:* ${exchangeStatus}\n` +
+                `• *Name:* ${customerName}\n` +
+                `• *Area/Village:* ${location}\n\n` +
+                `Please share the best rate and availability.`;
+
+            const encodedMessage = encodeURIComponent(whatsappMessage);
+            const whatsappUrl = `https://wa.me/918007908561?text=${encodedMessage}`;
+
+            // Open WhatsApp in new tab
+            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+        });
+    </script>
+</body>
+</html>
